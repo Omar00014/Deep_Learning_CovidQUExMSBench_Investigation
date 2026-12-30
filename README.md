@@ -1,13 +1,9 @@
-# Deep_Learning_CovidQUExMSBench_Investigation
-Deep learning within the healthcare sector exam protfolio - Unet experiment notebook
+# Deep learning within the healthcare sector exam protfolio - Unet experiment notebook
 
-# Does Augmentation Robustness Transfer? A U-Net Study of COVID-19 Infection Segmentation in Chest X-rays
+## Does Augmentation Robustness Transfer? A U-Net Study of COVID-19 Infection Segmentation in Chest X-rays
 
 This repository trains and evaluates a U-Net under four augmentation policies (none, rotation, contrast and combined) on CovidQUExMSBench at 128×128 pixels.
 
-## Research question
-
-To what extent does training-time rotation and contrast augmentation improve the robustness of a U-Net for COVID-19 infection segmentation in chest X-rays, both to the transformations used in training and to image corruptions not seen during training?
 
 ## Contents
 
