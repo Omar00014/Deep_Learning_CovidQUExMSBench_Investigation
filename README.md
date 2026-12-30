@@ -71,7 +71,16 @@ Rotation augmentation improved robustness to rotation and, to a smaller degree, 
 CovidQUExMSBench is distributed through [MedSegBench](https://github.com/zekikus/MedSegBench) and is derived from COVID-QU-Ex and QaTa-COV19. The dataset is not included in this repository; check the terms of the original sources before reusing it.
 
 <br><br><br>
-Example of the results the notebook
+# Some of the results I got when running the experiment:
+<br><br>
 <img width="989" height="440" alt="Performance degradation" src="https://github.com/user-attachments/assets/00c5c03f-5a25-400b-8757-fe43409b2307" />
+<br><br>
 <img width="1576" height="409" alt="Dice" src="https://github.com/user-attachments/assets/0d4145c7-d2d3-485a-b085-45780fbffe46" />
+<br><br>
+<img width="483" height="461" alt="Screenshot 2026-12-30 142011" src="https://github.com/user-attachments/assets/d13b6259-607f-4b7b-bc87-09979d857d11" />
+<br><br>
+<img width="473" height="413" alt="Screenshot 2026-12-30 142032" src="https://github.com/user-attachments/assets/17054591-d7b1-477e-986e-24e6fc521ac8" />
+<br><br>
+<img width="676" height="275" alt="Screenshot 2026-12-30 142038" src="https://github.com/user-attachments/assets/9313b093-91e7-4408-9b73-c9decbb176a0" />
+
 
