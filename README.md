@@ -1,5 +1,3 @@
-<img width="989" height="440" alt="Performance degradation" src="https://github.com/user-attachments/assets/00c5c03f-5a25-400b-8757-fe43409b2307" />
-<img width="1576" height="409" alt="Dice" src="https://github.com/user-attachments/assets/0d4145c7-d2d3-485a-b085-45780fbffe46" />
 # Deep_Learning_CovidQUExMSBench_Investigation
 Deep learning within the healthcare sector exam protfolio - Unet experiment notebook
 
@@ -72,7 +70,8 @@ Rotation augmentation improved robustness to rotation and, to a smaller degree, 
 
 CovidQUExMSBench is distributed through [MedSegBench](https://github.com/zekikus/MedSegBench) and is derived from COVID-QU-Ex and QaTa-COV19. The dataset is not included in this repository; check the terms of the original sources before reusing it.
 
-
+<br><br><br>
+Example of the results the notebook
 <img width="989" height="440" alt="Performance degradation" src="https://github.com/user-attachments/assets/00c5c03f-5a25-400b-8757-fe43409b2307" />
 <img width="1576" height="409" alt="Dice" src="https://github.com/user-attachments/assets/0d4145c7-d2d3-485a-b085-45780fbffe46" />
 
